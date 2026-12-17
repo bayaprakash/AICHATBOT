@@ -1,0 +1,13 @@
+# Import-substitution manufacturing (India) — founder research pack
+
+Goal: find manufacturing products India imports heavily every year, that a founder could start making, and that can attract government support.
+
+| File | Content |
+|---|---|
+| [01_what_india_imports_every_year.md](01_what_india_imports_every_year.md) | FY26 import structure; the two government substitution lists; evidence by category |
+| [02_startable_opportunities_ranked.md](02_startable_opportunities_ranked.md) | Ranked opportunities (Tier A/B/C), shortlist, 2-week validation method |
+| [03_government_support_map.md](03_government_support_map.md) | Budget 2026-27 and existing schemes, with confidence tags; what fits which project size |
+| [04_founder_playbook.md](04_founder_playbook.md) | Step-by-step from product choice to plant, registrations and incentive applications |
+| [05_risks_and_data_gaps.md](05_risks_and_data_gaps.md) | Risks, data gaps, and the checklist to make it decision-grade |
+
+**Honesty note:** product-level (HS-8) import values and many scheme guidelines could not be verified from here; figures are from news/consultancy summaries and may conflict. Use this as a map for what to verify, not as a final investment case.
