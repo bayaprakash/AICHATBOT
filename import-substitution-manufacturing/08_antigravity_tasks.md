@@ -24,7 +24,8 @@ policy validity date, application portal URL. Use only official .gov.in policy P
 ```
 On https://www.dgtr.gov.in/ find the current status (initiation, preliminary, final findings, Ministry of Finance
 customs notification) of anti-dumping cases on (a) CRGO electrical steel and amorphous metal from China, Japan,
-Korea, Russia (initiated 22 June 2026) and (b) cold-rolled non-oriented electrical steel from China.
+Korea, Russia (initiated 22 June 2026) and (b) confirm the CRNO duty on China in force since 18 Dec 2025
+(Notification 35/2025-Cus(ADD)) on the e-Gazette, with rates per exporter.
 Also check whether any case covers finished laminations, cores or motor parts. Give dates and notification numbers.
 ```
 

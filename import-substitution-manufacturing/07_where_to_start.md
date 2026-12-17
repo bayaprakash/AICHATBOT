@@ -7,7 +7,7 @@
 **Business:** take electrical-steel coils (CRGO for transformers, CRNO for motors), slit and cut or stamp them into laminations, and supply cores or lamination stacks to transformer and motor makers.
 
 ### Why this one
-1. **Two import pools, one process.** Motor parts (850300, **$1.2B**, 82% China, +17%/yr) and transformer parts (850490, **$891M**, 75% China, +19%/yr). Not all of these HS codes are laminations — the 8-digit split is still needed (file 08) — but laminations and cores are a core part of both.
+1. **Two import pools, one process.** Motor parts (850300, **$1.2B**, 82% China, +17%/yr) and transformer parts (850490, **$891M**, 75% China, +19%/yr). **Latest (Jan–Aug 2026 vs 2025):** motor parts **+105%**, transformer parts **+31%** — the gap is widening (file 06). Not all of these HS codes are laminations — the 8-digit split is still needed (file 08) — but laminations and cores are a core part of both.
 2. **Demand drivers are policy-backed and multi-year:**
    - Transformer demand of 13–14 lakh MVA over FY27–31 (reported).
    - BEE star-rating rules for transformers.
@@ -23,8 +23,8 @@
 
 ### Honest risks
 - **Input price risk is large.** CRGO is 40–50% of transformer cost (KNN).
-  - DGTR opened an anti-dumping probe on CRGO and amorphous metal from China, Japan, Korea and Russia on 22 Jun 2026. MSME transformer makers opposed it.
-  - A separate five-year duty on Chinese CRNO has been recommended.
+  - **CRGO (transformer steel):** DGTR opened an anti-dumping probe on CRGO and amorphous metal from China, Japan, Korea and Russia on 22 Jun 2026. MSME transformer makers opposed it. As of 17 Dec 2026 I found **no preliminary or final findings**. A provisional decision typically comes about six months after initiation, so it could arrive any time.
+  - **CRNO (motor steel):** a five-year anti-dumping duty on Chinese CRNO is **already in force** since 18 Dec 2025, at about $223.82–414.92 per tonne depending on the exporter (reported notification 35/2025-Cus(ADD); verify on the e-Gazette). This raises the cost of Chinese motor steel. It does not appear to cover finished laminations, which helps local stampers against imported steel but not against imported finished parts.
   - If duties come in, steel costs rise for everyone. Your margin must come from processing, not from trading steel.
 - **Supply concentration.** JSW JFE is the only domestic CRGO maker. Keep import options and avoid holding large stock.
 - **China can still ship finished laminations and cores.** Watch whether duties also cover finished parts.
@@ -84,4 +84,9 @@ Choose moulds instead of laminations if you or your partner already have tool-ro
 - [ETMM — Die & Mould India 2026](https://www.etmm-online.com/die-mould-india-expo-2026-tooling-industry-a-03a7f736c66ac173d652bb09a1e0557d/)
 - [Autocar Pro — China 36% of auto component imports](https://www.autocarpro.in/news/china-solidifies-its-grip-as-indias-primary-source-for-auto-components-with-a-dominant-36-percent-share-of-total-imports-133464)
 - [IMARC Engineering — BLDC motor plant guide](https://www.imarcengineering.com/blog/how-to-set-up-bldc-motor-manufacturing-plant-in-india)
-- Import data: [UN Comtrade](https://comtradeplus.un.org/)
+- [KNN — India imposes 5-year anti-dumping duty on Chinese electrical steel (CRNO)](https://knnindia.co.in/news/newsdetails/sectors/exportimports/india-imposes-5-year-anti-dumping-duty-on-chinese-electrical-steel-imports)
+- [SMM — India sets 5-year AD duty on electrical steel from China](https://news.metal.com/newscontent/103681594-smm-steelindia-sets-5-year-ad-duty-on-electrical-steel-imports-from-china)
+- [Notification 35/2025-Cus(ADD), third-party copy](https://worldtradescanner.com/Ntfn%2035-Cus(ADD)-18.12.2025.htm)
+- [SM Steels — CRGO anti-dumping investigation explainer](https://www.smsteels.org/post/crgo-anti-dumping-india-2026)
+- [BW Businessworld — India opens probe into electrical steel imports](https://www.businessworld.in/article/india-opens-anti-dumping-probe-into-electrical-steel-imports-612235)
+- Import data: [UN Comtrade](https://comtradeplus.un.org/) (annual 2022/2025; monthly to Aug 2026)

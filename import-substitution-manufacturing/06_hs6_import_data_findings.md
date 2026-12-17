@@ -4,6 +4,26 @@
 >
 > **Limits:** HS-6 codes are broad (e.g. 850300 covers *all* motor/generator parts, from fan laminations to wind-turbine parts). India's own 8-digit codes (tradestat.commerce.gov.in) split these further — that site was not reachable from here (see file 08). Calendar 2025 is not the same as FY26.
 
+## Latest data check (17 Dec 2026): Jan–Aug 2026 vs Jan–Aug 2025
+Annual 2026 data does not exist yet. Comtrade has India's **monthly data up to August 2026**; September onwards is not published. Comparing the same eight months:
+
+| HS-6 | Product | Jan–Aug 2026 | Jan–Aug 2025 | Change |
+|---|---|---|---|---|
+| 850300 | Motor/generator parts | $1,233M | $600M | **+105%** |
+| 850490 | Transformer/converter/inductor parts | $754M | $577M | **+31%** |
+| 850450 | Inductors | $454M | $369M | +23% |
+| 853590 | Switching/protection apparatus (>1 kV) | $189M | $152M | +24% |
+| 848071 | Injection/compression moulds | $339M | $309M | +10% |
+| 848079 | Other moulds | $219M | $214M | +2% |
+| 722511 | CRGO electrical steel | $411M | $516M | **−20%** |
+| 860719 | Railway axles/wheels/parts | $157M | $205M | −23% |
+
+**What this says:**
+- The import gap in the top pick is **widening fast in 2026**. Motor-parts imports in eight months already exceed all of 2025.
+- 850300 also includes generator parts, e.g. for wind turbines, so part of the jump may not be laminations. The 8-digit split (file 08, Task 1) is needed to confirm.
+- CRGO imports fell. Possible reasons are buyers waiting on the anti-dumping probe, price falls or more domestic supply. Not verified.
+- Moulds are flat. Railway parts fell.
+
 ## Headline checks
 - India's CY2025 imports in this data: **$752.7B** — consistent with the ~$775B FY26 figure in file 01.
 - **1,187 HS-6 products had imports above $50M** in 2025 (total $716.5B). This is close to the government's reported list of 1,272 products above $50M (file 01), so it is a reasonable stand-in for that unpublished list.
