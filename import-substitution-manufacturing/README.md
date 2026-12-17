@@ -14,6 +14,7 @@ Goal: find manufacturing products India imports heavily every year, that a found
 | [08_antigravity_tasks.md](08_antigravity_tasks.md) | Prompts to run in Google Antigravity for gaps I couldn't reach |
 | [09_entry_menu_reduce_imports.md](09_entry_menu_reduce_imports.md) | **Menu of 26 products** you could enter, by background, with 2026 trend |
 | [project-report-motor-laminations/](project-report-motor-laminations/PROJECT_REPORT.md) | **Project report**: CRNO motor laminations, phased plan, financial model (`model.py`) |
+| [project-report-motor-laminations/LISTED_PEERS.md](project-report-motor-laminations/LISTED_PEERS.md) | Listed companies already in laminations/cores (Pitti, Jay Bee, Vilas, Mangal, TMC) and what they mean for the plan |
 | [data/](data/) | 1,187-product import table (CSV) and the scripts to rebuild it |
 
 **Honesty note:** product-level (HS-8) import values and many scheme guidelines could not be verified from here; figures are from news/consultancy summaries and may conflict. Use this as a map for what to verify, not as a final investment case.
