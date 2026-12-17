@@ -1,5 +1,7 @@
 # 02 — Startable opportunities, ranked for a first-time founder
 
+> **Update (17 Dec 2026):** product-level import data in [06](06_hs6_import_data_findings.md) moves **medical consumables down to Tier B** (imports are mostly premium products from the US, EU and Japan; China only 3–12%), and confirms transformer/motor laminations and moulds as the strongest starts. See [07_where_to_start.md](07_where_to_start.md).
+
 > This ranking is **my judgment** built on the import evidence in file 01. Capital and tech-difficulty bands are rough planning ranges from general industry knowledge, **not** quotes — get vendor quotations before relying on them. "Scheme fit" refers to schemes described in file 03.
 
 ## How I ranked
