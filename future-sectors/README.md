@@ -19,6 +19,7 @@ Market focus: **India (NSE/BSE)** with a few global reference names. Say so if y
 | 12 | [12_overlooked_diamond_in_dust_sectors.md](12_overlooked_diamond_in_dust_sectors.md) | Overlooked/boring sectors (recycling, medical devices, specialty chemicals, TIC) and a diamond-vs-trap screen |
 | 13 | [13_gap_closure_and_remaining_gaps.md](13_gap_closure_and_remaining_gaps.md) | Previously unchecked names now covered (recycling, defence, solar, medical devices, peptide CDMOs) plus what is still missing |
 | 14 | [14_sai_life_sciences_deep_dive.md](14_sai_life_sciences_deep_dive.md) | Full research on Sai Life Sciences: sector comparison, business model, products, story, problem solved, independent views, dynamic fundamentals |
+| 15 | [15_sme_stocks_future_sector_check.md](15_sme_stocks_future_sector_check.md) | SME stocks (Vilas Transcore, Jay Bee Laminations, Maxwell Engineering, Sollfege) run through the sector, stage, impact, scorecard and red-flag checks |
 
 ## Read this first (honesty note)
 - **Not investment advice.** Names are *research candidates to investigate*, not buy calls.
